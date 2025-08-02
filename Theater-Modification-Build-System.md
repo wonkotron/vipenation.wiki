@@ -1,6 +1,3 @@
-# VIPENATION
-A collection of resources for [Falcon BMS](https://www.falcon-bms.com)
-
 # Theater Modification Build System
 Provides a framework creating, updating, and packaging modifications to __existing__ theaters.  The goal of any developer using this toolchain is to create the least intrusive modifications possible so that upstream changes can be easily merged.
 

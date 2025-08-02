@@ -2,7 +2,7 @@ Provides a framework creating, updating, and packaging modifications to __existi
 
 ## Toolchain
 ### Dependencies
-* Python 3.x
+* [Python 3.x](https://www.python.org/downloads/)
 
 ### [build_theater.py](../blob/main/build_theater.py)
 A command line utility for packaging theater modifications.  [Usage Example](../blob/main/theaters/build_ag_ito.bat)

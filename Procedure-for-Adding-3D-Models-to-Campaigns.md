@@ -27,6 +27,7 @@ Modifying Falcon BMS databases comes with many pitfalls which will corrupt your 
     * NOTE:  In this example your model would be located at:
 
         `\Falcon BMS 4.38\Data\Add-On [TARGET THEATER]\Terrdata\objects\Models\5660`
+    * NOTE:  Models do not need to be in sequence.  Proceeding with model #6000 works in this example.
     * **CAUTION**:  What you choose here may introduce a maintainability issue when BMS or the target theater updates
 
 ### Add the **Model** as a **Feature**

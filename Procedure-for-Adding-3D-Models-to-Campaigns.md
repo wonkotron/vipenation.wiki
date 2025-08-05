@@ -1,4 +1,3 @@
-# Procedure for Adding 3D Models to Campaigns
 ## Scope
 This article describes a basic process for adding a static *Model* to Falcon BMS for use as a *Feature* at an *Objective* in a *Theater* for use in *Campaigns*.
 
